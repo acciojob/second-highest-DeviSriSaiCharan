@@ -10,7 +10,15 @@
 	<script>
 		function secondHighest(arr) {
 			//Write your code here
+			let n = nums.length;
+			if(n < 2) return -Infinity;
 			
+			let nums = [...arr].sort().reverse();
+			for(let i=1 ; i<n ; i++) {
+				if(nums[i] != nums[i-1]) return nums[i];
+			}
+
+			return -Infinity;
 		}
 
 		function Main() {
